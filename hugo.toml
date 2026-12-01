@@ -4,6 +4,9 @@ title = 'Winthrop Gillis'
 buildDrafts = true
 enableEmoji = true
 
+[params]
+description = 'Research scientist and engineer building machine-learning systems for scientific discovery.'
+
 [markup]
 defaultMarkdownHandler = "goldmark"
 
@@ -14,8 +17,8 @@ unsafe = true
 block = true
 
 [markup.highlight]
-# style = "tokyonight-moon"
-style = "nord"
+# Colors come from assets/stylesheets/_syntax.scss
+noClasses = false
 lineNos = false
 
 [services]

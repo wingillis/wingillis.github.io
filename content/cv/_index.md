@@ -1,13 +1,16 @@
 ---
-title: CV
+title: Science
+description: Papers, presentations, patents and press from Winthrop Gillis.
 ---
+
+# Science
 
 {{< cv-and-scholar scholar="https://scholar.google.com/citations?user=hxoCF_cAAAAJ" cv="documents/WinthropGillis2025.pdf" >}}
 
 ## Papers
 
 Dana Rubi Levy<sup>1</sup>, **Winthrop F Gillis**<sup>1</sup>, Caleb Weinreb<sup>1</sup>, Minhua Mei, David Brann, Nigel Hunter, J'Kayla Anthis, Rockwell Anyoha, Scott W Linderman, Sandeep Robert Datta.
-[**Natural behavior embodies a continuous aging clock**]().
+**Natural behavior embodies a continuous aging clock**.
 _In Preparation._ 2025. <sup>1</sup>These authors contributed equally.
 
 Jack Lindsey, Jeffrey E Markowitz, **Winthrop F Gillis**, Sandeep Robert Datta, Ashok Litwin-Kumar.

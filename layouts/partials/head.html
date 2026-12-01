@@ -1,25 +1,22 @@
-<title>{{ .Site.Title }} | {{ .Params.Title }}</title>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css" integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0eXz/tH3II7uKZ9msv++Ls" crossorigin="anonymous">
+<title>{{ if .IsHome }}{{ .Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+{{- with or .Description site.Params.description }}
+<meta name="description" content="{{ . }}">
+{{- end }}
+<meta name="theme-color" content="#0b3239">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+<link rel="preload" href="/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
-{{- $grid := resources.Get "stylesheets/grid-sys.css" -}}
-{{- $navbar := resources.Get "stylesheets/navbar.scss" | css.Sass | resources.Minify -}}
-{{ $site_styling := resources.Get "stylesheets/site_styling.scss" | css.Sass | resources.Minify }}
+{{- $styles := resources.Get "stylesheets/site_styling.scss" | css.Sass | resources.Minify | resources.Fingerprint }}
+<link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}">
 
-<link rel="stylesheet" href="{{ $grid.Permalink }}">
-<link rel="stylesheet" href="{{ $navbar.Permalink }}">
-<link rel="stylesheet" href="{{ $site_styling.Permalink }}">
+{{- if .Params.plotly }}
+<script src="https://cdn.plot.ly/plotly-3.0.1.min.js" charset="utf-8" defer></script>
+{{- end }}
 
-{{- if .Params.plotly -}}
-<!-- <script src="https://cdn.plot.ly/plotly-latest.min.js"></script> -->
-<script src="https://cdn.plot.ly/plotly-3.0.1.min.js" charset="utf-8"></script>
-{{- end -}}
-
-{{- with .OutputFormats.Get "rss" -}}
-  {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
-{{- end -}}
+{{- with .OutputFormats.Get "rss" }}
+{{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
+{{- end }}

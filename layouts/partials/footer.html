@@ -1,8 +1,6 @@
-<footer>
-  <div class="centered">
-    <p style="opacity: 0.58; font-size: 0.78em;">
-      <a href="https://github.com/wingillis/wingillis.github.io">Source code</a>
-      for this website
-    </p>
+<footer class="site-footer">
+  <div class="wrap">
+    {{- if not .IsHome }}{{ partial "social-links.html" . }}{{ else }}<span></span>{{ end }}
+    <p><a href="https://github.com/wingillis/wingillis.github.io">Source code</a> for this website</p>
   </div>
 </footer>

@@ -1,19 +1,34 @@
-{{ $src := .Get "src" }}
-{{ $image := resources.Get $src }}
+{{- $src := .Get "src" -}}
+{{- $image := resources.Get $src -}}
+{{- $url := $src -}}
+{{- $width := .Get "width" -}}
+{{- $height := .Get "height" -}}
+{{- $video := "" -}}
+{{- $poster := "" -}}
 
-{{ $imageURL := "" }}
-{{ if or $image (not (strings.HasPrefix $src "http")) }}
-  {{ if and (ne $image.MediaType.SubType "svg") (ne $image.MediaType.SubType "gif")}}
-    {{ $filter := images.Process "webp" }}
-    {{ $image = $image | images.Filter $filter }}
-  {{ end }}
-  {{ $imageURL = $image.Permalink }}
-{{ else }}
-  {{ $imageURL = $src }}
-{{ end }}
+{{- with $image -}}
+  {{- $sub := .MediaType.SubType -}}
+  {{- if eq $sub "gif" -}}
+    {{- /* Animated GIFs ship as an MP4 encoded next to them (much smaller). */ -}}
+    {{- with resources.Get (replace $src ".gif" ".mp4") -}}
+      {{- $video = .RelPermalink -}}
+      {{- with resources.Get (replace $src ".gif" "-poster.jpg") }}{{ $poster = .RelPermalink }}{{ end -}}
+    {{- end -}}
+    {{- if not $video }}{{ $url = .RelPermalink }}{{ end -}}
+  {{- else if eq $sub "svg" -}}
+    {{- $url = .RelPermalink -}}
+  {{- else -}}
+    {{- $processed := . | images.Filter (images.Process "webp") -}}
+    {{- $url = $processed.RelPermalink -}}
+    {{- if not $width }}{{ $width = $processed.Width }}{{ $height = $processed.Height }}{{ end -}}
+  {{- end -}}
+  {{- if and (not $width) (ne .MediaType.SubType "svg") }}{{ $width = .Width }}{{ $height = .Height }}{{ end -}}
+{{- end -}}
 
-{{ $figureParams := dict 
-  "src" $imageURL
+{{- partial "figure.html" (dict
+  "src" $url
+  "video" $video
+  "poster" $poster
   "alt" (.Get "alt")
   "caption" (.Get "caption")
   "class" (.Get "class")
@@ -23,9 +38,7 @@
   "link" (.Get "link")
   "target" (.Get "target")
   "rel" (.Get "rel")
-  "width" (.Get "width")
-  "height" (.Get "height")
+  "width" $width
+  "height" $height
   "imgStyle" (.Get "imgStyle")
-}}
-
-{{ partial "figure.html" $figureParams }}
+) -}}

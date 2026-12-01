@@ -74,7 +74,6 @@ Any email longer than 8,000 tokens will be truncated when it is fed into the emb
 | ------------------ | --------------------------- | -------------------------- |
 | Mean               | ~4,500                      | ~450                       |
 | 99.5-th percentile | ~52,000                     | ~4,300                     |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 After cleaning, most emails have fewer than 5,000 tokens and thus truncation is rare. Now if an email is truncated, there is enough contextual information to generate a useful embedding (i.e., the email is not saturated with markup noise).
 
@@ -123,7 +122,6 @@ Given the difficulty in using the above unsupervised techniques to create email 
 | Customer service and support                        | Customer service, support, or help desk content.                                                              |
 | Account security and privacy                        | Security notifications, data protection alerts.                                                               |
 | Other                                               | Emails that don't fit into the other categories.                                                              |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 They span a large breadth of possible emails but aren't all-inclusive; "Other" is a catch-all to handle outlier categories. This categorization is good enough for my needs, but not perfect. If I strove for perfect, I would not have finished this project. Ultimately, I ended up with 11 categories.
 
@@ -365,7 +363,6 @@ The top 5 models are shown below.
 | Granite-3.1-2b | 0.193733                        |
 | Llama-3.1-8b   | 0.24509                         |
 | Qwen-2.5-7b    | 0.245099                        |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 There we have it. Our contenders for creating a training dataset for the classifier are **Granite-3.1-8b** and **Tulu-3**!
 
@@ -391,7 +388,6 @@ I've selected a set of classifiers to train, ordered by simplicity:
 | (Gaussian) Naive Bayes              | Good for document classification using text-based representations like bag-of-words or frequency counting of discrete data. In this case we are in a continuous embedding space, thus we use a Gaussian prior. |
 | K-nearest neighbors                 | Highly dependent on the training data, thus uses a lot of memory. Test data must be compared to all training data.                                                                                             |
 | Random forest                       | Longest to train and often requires many decision trees to work successfully. However, is quite robust to data scale, nonlinearities and noise.                                                                |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 After performing a non-exhaustive grid search, I selected the best performing hyperparameter set for each classifier type. Below I compare the results for all classifiers trained on labels from either the Tulu-3 or Granite-3.1-8b LLMs.
 
@@ -434,7 +430,6 @@ Example 1:
 |         0% | Travel, scheduling and calendar events |
 |         0% | Customer service and support           |
 |         0% | Financial information                  |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 Example 2:
 
@@ -448,7 +443,6 @@ Example 2:
 |        21% | Personal or professional correspondence             |
 |        13% | Account security and privacy                        |
 |        13% | Other                                               |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 The model is very confident that the Amazon email is an order confirmation, while less confident that the lab inspection email belongs in the technical information category. This information is very useful, because I can use it to define a confidence threshold where the model then defers to me for the final say. For instance, I would actually classify the second example as "personal or professional correspondence". I can take this a step further, and add any email the model defers to me to the training dataset and subsequently improve the classifier.
 
@@ -539,7 +533,6 @@ Model table. Shows how the models named in this post map onto the models pulled 
 | SmolLM-2-1.7b            | smollm2:latest                               | 1.71             |
 | Tulu-3                   | tulu3:latest                                 | 8.03             |
 | Tulu-3.1                 | hf.co/bartowski/allenai_Llama-3.1-Tulu-3.1-8B-GGUF:Q6_K | 8.03  |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 Shared Ollama parameters for all LLM-based text generation:
 
@@ -549,7 +542,6 @@ Shared Ollama parameters for all LLM-based text generation:
 | Temperature (default value used)            | 0             |
 | Temperature (only for consistency analysis) | 0.75          |
 | JSON schema for structured output           | [GitHub link](https://github.com/wingillis/email-categorization-with-llms/blob/main/prediction_schema.json) |
-{class="pure-table-horizontal pure-table pure-table-striped"}
 
 Computer specs:
 

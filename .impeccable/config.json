@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marketing-buzzword",
+        "value": "*",
+        "files": [
+          "public/posts/2016-11-11-finger-possible/index.html"
+        ],
+        "createdAt": "2026-12-01T15:53:49.347Z",
+        "reason": "Claude: phrase is the author's own 2016 blog prose (content/posts/2016-11-11-finger-possible.md:127), not UI or marketing copy"
+      }
+    ]
+  }
+}

@@ -1,16 +1,22 @@
 {{ define "main" }}
-<div class="extra-padding">
-  <div class="content pure-g text-content{{ if eq .Section "posts" }} post{{ end }}">
-    <div class="pure-u-1">
-      <h1>{{ .Params.title }} </h1>
-      {{ .Content }}
-    </div>
+<article class="page wrap">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{- if eq .Section "posts" }}
+    <p class="page-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      · {{ .ReadingTime }} min read
+    </p>
+    {{- end }}
+  </header>
+  <div class="prose">
+    {{ .Content }}
   </div>
-</div>
+</article>
 
-{{- if .Params.plotly -}}
-{{- $plotly := resources.Get "scripts/render_plotly.js" -}}
-<script type="text/javascript" src="{{ $plotly.Permalink }}"></script>
-{{- end -}}
-
+{{- if .Params.plotly }}
+{{- with resources.Get "scripts/render_plotly.js" | resources.Minify }}
+<script src="{{ .RelPermalink }}" defer></script>
+{{- end }}
+{{- end }}
 {{ end }}
