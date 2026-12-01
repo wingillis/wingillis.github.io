@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T15:55:00.218959+00:00",
+  "title": "Design System: Winthrop Gillis",
+  "extensions": {
+    "colorMeta": {
+      "deep-teal": {
+        "role": "neutral",
+        "displayName": "Deep Teal",
+        "canonical": "#0b3239",
+        "tonalRamp": [
+          "#173135",
+          "#22555e",
+          "#287c8b",
+          "#2aa6bc",
+          "#52c1d5",
+          "#8bceda",
+          "#c2e0e5",
+          "#eef5f6"
+        ]
+      },
+      "teal-surface": {
+        "role": "neutral",
+        "displayName": "Teal Surface",
+        "canonical": "#0f3c44",
+        "tonalRamp": [
+          "#183034",
+          "#23545c",
+          "#2b7a88",
+          "#2ea3b8",
+          "#56bfd2",
+          "#8dccd8",
+          "#c3dfe4",
+          "#eff5f6"
+        ]
+      },
+      "code-well": {
+        "role": "neutral",
+        "displayName": "Code Well",
+        "canonical": "#072429",
+        "tonalRamp": [
+          "#173136",
+          "#20565f",
+          "#257e8d",
+          "#26a9bf",
+          "#4fc4d8",
+          "#89d0dc",
+          "#c1e1e6",
+          "#eef5f6"
+        ]
+      },
+      "teal-rule": {
+        "role": "neutral",
+        "displayName": "Teal Rule",
+        "canonical": "#24535b",
+        "tonalRamp": [
+          "#1d2d30",
+          "#2c4d53",
+          "#3a7079",
+          "#4494a1",
+          "#6ab2be",
+          "#99c4cc",
+          "#c8dcdf",
+          "#f0f4f5"
+        ]
+      },
+      "mist-text": {
+        "role": "neutral",
+        "displayName": "Mist Text",
+        "canonical": "#edf5f2",
+        "tonalRamp": [
+          "#202d28",
+          "#334d43",
+          "#446e5e",
+          "#54927a",
+          "#78b09b",
+          "#a2c3b7",
+          "#ccdbd6",
+          "#f1f4f3"
+        ]
+      },
+      "sea-glass-muted": {
+        "role": "neutral",
+        "displayName": "Sea-Glass Muted",
+        "canonical": "#9ccbc1",
+        "tonalRamp": [
+          "#1f2d2a",
+          "#324e48",
+          "#427066",
+          "#519486",
+          "#76b2a5",
+          "#a0c5bd",
+          "#ccdcd8",
+          "#f0f4f3"
+        ]
+      },
+      "aqua-link": {
+        "role": "primary",
+        "displayName": "Aqua Link",
+        "canonical": "#8fe0d6",
+        "tonalRamp": [
+          "#1a3330",
+          "#265953",
+          "#308378",
+          "#36b0a1",
+          "#5dcbbd",
+          "#92d3cb",
+          "#c5e2df",
+          "#eff6f5"
+        ]
+      },
+      "lagoon-strong": {
+        "role": "primary",
+        "displayName": "Lagoon Strong",
+        "canonical": "#55cbd3",
+        "tonalRamp": [
+          "#193233",
+          "#25575a",
+          "#2e7f84",
+          "#33aab2",
+          "#5bc6cd",
+          "#90d0d5",
+          "#c4e1e3",
+          "#eff5f6"
+        ]
+      },
+      "pale-mint-button": {
+        "role": "neutral",
+        "displayName": "Pale Mint Button",
+        "canonical": "#d5f1d4",
+        "tonalRamp": [
+          "#1c321b",
+          "#2b5629",
+          "#377e34",
+          "#40aa3c",
+          "#66c563",
+          "#97d095",
+          "#c7e1c6",
+          "#eff5ef"
+        ]
+      },
+      "pale-mint-hover": {
+        "role": "neutral",
+        "displayName": "Pale Mint Hover",
+        "canonical": "#f2fbf1",
+        "tonalRamp": [
+          "#1c331a",
+          "#2c5927",
+          "#398231",
+          "#43af37",
+          "#69ca5e",
+          "#99d392",
+          "#c8e2c5",
+          "#f0f6ef"
+        ]
+      },
+      "button-ink": {
+        "role": "neutral",
+        "displayName": "Button Ink",
+        "canonical": "#0a3b40",
+        "tonalRamp": [
+          "#163336",
+          "#1f5a60",
+          "#24858f",
+          "#24b3c1",
+          "#4dcddb",
+          "#88d5dd",
+          "#c1e3e7",
+          "#eef6f7"
+        ]
+      },
+      "portrait-mint": {
+        "role": "neutral",
+        "displayName": "Portrait Mint",
+        "canonical": "#c9e4dc",
+        "tonalRamp": [
+          "#1f2e29",
+          "#314f46",
+          "#417263",
+          "#4f9781",
+          "#74b4a1",
+          "#9fc6ba",
+          "#cbdcd7",
+          "#f0f4f3"
+        ]
+      },
+      "white-emphasis": {
+        "role": "neutral",
+        "displayName": "White Emphasis",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#949494",
+          "#b2b2b2",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "lagoon-tint": {
+        "role": "primary",
+        "displayName": "Lagoon Tint",
+        "canonical": "rgba(85, 203, 211, 0.14)",
+        "tonalRamp": [
+          "#193233",
+          "#25575a",
+          "#2e7f84",
+          "#33aab2",
+          "#5bc6cd",
+          "#90d0d5",
+          "#c4e1e3",
+          "#eff5f6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home page name only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page and post h1."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Prose h2."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Prose h3 and post-list titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Home introduction paragraphs."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running prose, capped at the 37rem measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Meta lines, captions, footer, home Selected papers heading and paper meta."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Code blocks and inline code (IBM Plex Mono)."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state-fade",
+        "value": "150ms ease-out",
+        "purpose": "Color, underline and background transitions on links, buttons and gallery thumbnails."
+      },
+      {
+        "name": "reduced-motion-video",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Autoplaying MP4 loops (former GIFs) have autoplay removed and are paused."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "home-collapse",
+        "value": "48rem"
+      },
+      {
+        "name": "compact",
+        "value": "34rem"
+      }
+    ],
+    "layout": {
+      "container": "60rem",
+      "measure": "37rem",
+      "breakout": "50rem",
+      "gutter": "clamp(1rem, 4vw, 2rem)",
+      "target": "2.75rem",
+      "focusRing": "2px solid var(--accent-strong), offset 3px"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single main action on a page.",
+      "html": "<a class=\"ds-button\" href=\"#\">See publications</a>",
+      "css": ".ds-button{display:inline-flex;align-items:center;min-height:var(--target,2.75rem);padding:0 var(--space-5,1.5rem);background:var(--button-bg,#d5f1d4);color:var(--button-text,#0a3b40);font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);font-weight:600;text-decoration:none;border:0;border-radius:var(--radius,4px);transition:background-color 150ms ease-out}.ds-button:hover{background:var(--button-bg-hover,#f2fbf1)}.ds-button:focus-visible{outline:2px solid var(--accent-strong,#55cbd3);outline-offset:3px}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary actions in link rows.",
+      "html": "<a class=\"ds-button-quiet\" href=\"#\">Google Scholar</a>",
+      "css": ".ds-button-quiet{display:inline-flex;align-items:center;min-height:var(--target,2.75rem);padding:0 var(--space-5,1.5rem);background:transparent;color:var(--text,#edf5f2);box-shadow:inset 0 0 0 1px var(--rule,#24535b);font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);font-weight:600;text-decoration:none;border-radius:var(--radius,4px);transition:background-color 150ms ease-out}.ds-button-quiet:hover{background:var(--accent-tint,rgba(85,203,211,.14));color:#fff}.ds-button-quiet:focus-visible{outline:2px solid var(--accent-strong,#55cbd3);outline-offset:3px}"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Header row: site name left, four section links right; current section underlined in lagoon.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-site-name\" href=\"#\">Winthrop Gillis</a><nav><ul class=\"ds-nav\"><li><a href=\"#\" aria-current=\"page\">Science</a></li><li><a href=\"#\">Software</a></li><li><a href=\"#\">Blog</a></li><li><a href=\"#\">Art</a></li></ul></nav></header>",
+      "css": ".ds-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:2rem;min-height:4rem;padding:0 1rem;background:var(--bg,#0b3239);border-bottom:1px solid var(--rule,#24535b);font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif)}.ds-site-name{color:var(--text,#edf5f2);font-weight:600;text-decoration:none}.ds-site-name:hover{color:#fff}.ds-nav{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}.ds-nav a{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--text-muted,#9ccbc1);text-decoration:none;border-bottom:1px solid transparent}.ds-nav a:hover{color:var(--text,#edf5f2)}.ds-nav a[aria-current]{color:var(--text,#edf5f2);border-bottom-color:var(--accent-strong,#55cbd3)}.ds-nav a:focus-visible,.ds-site-name:focus-visible{outline:2px solid var(--accent-strong,#55cbd3);outline-offset:3px}"
+    },
+    {
+      "name": "Icon Links",
+      "kind": "custom",
+      "refersTo": "icon-link",
+      "description": "Monochrome currentColor SVG links with aria-label and 44px targets.",
+      "html": "<ul class=\"ds-icon-links\"><li><a href=\"#\" aria-label=\"GitHub\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z\"/></svg></a></li><li><a href=\"#\" aria-label=\"Email\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M2 5h20v14H2V5zm2 2v.5l8 5 8-5V7H4zm16 2.85-8 5-8-5V17h16V9.85z\"/></svg></a></li></ul>",
+      "css": ".ds-icon-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}.ds-icon-links a{display:grid;place-items:center;width:2.75rem;height:2.75rem;color:var(--text-muted,#9ccbc1);border-radius:var(--radius,4px)}.ds-icon-links a:hover{color:#fff;background:var(--accent-tint,rgba(85,203,211,.14))}.ds-icon-links a:focus-visible{outline:2px solid var(--accent-strong,#55cbd3);outline-offset:3px}.ds-icon-links svg{width:1.25rem;height:1.25rem;fill:currentColor}"
+    },
+    {
+      "name": "Prose Link",
+      "kind": "custom",
+      "refersTo": "aqua-link",
+      "description": "Aqua body link with a 1px offset underline.",
+      "html": "<p class=\"ds-prose\">Read the <a href=\"#\">full paper</a> for details.</p>",
+      "css": ".ds-prose{color:var(--text,#edf5f2);font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);font-size:1.0625rem;line-height:1.65;max-width:37rem}.ds-prose a{color:var(--accent,#8fe0d6);text-decoration-line:underline;text-decoration-color:rgba(143,224,214,.45);text-decoration-thickness:1px;text-underline-offset:.2em;transition:color 150ms ease-out,text-decoration-color 150ms ease-out}.ds-prose a:hover{color:#fff;text-decoration-color:currentColor}.ds-prose a:focus-visible{outline:2px solid var(--accent-strong,#55cbd3);outline-offset:3px;border-radius:2px}"
+    },
+    {
+      "name": "Code Block",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Recessed code well that breaks out to the container width.",
+      "html": "<pre class=\"ds-pre\"><code>import numpy as np\nx = np.arange(10)</code></pre>",
+      "css": ".ds-pre{margin:0;padding:1rem 1.5rem;background:var(--code-bg,#072429);color:#e6edf3;border:1px solid var(--rule,#24535b);border-radius:var(--radius,4px);overflow-x:auto;font-family:var(--font-mono,'IBM Plex Mono',ui-monospace,monospace);font-size:.875rem;line-height:1.6}"
+    },
+    {
+      "name": "Post List Item",
+      "kind": "card",
+      "refersTo": "post-list",
+      "description": "Rule-separated blog entry: title, muted date, summary.",
+      "html": "<article class=\"ds-post\"><h2><a href=\"#\">Categorizing email with a local LLM</a></h2><p class=\"ds-meta\">February 17, 2025</p><p>A small pipeline for sorting an inbox.</p></article>",
+      "css": ".ds-post{max-width:37rem;padding-block:1.5rem;border-top:1px solid var(--rule,#24535b);color:var(--text,#edf5f2);font-family:var(--font-sans,'IBM Plex Sans',system-ui,sans-serif);line-height:1.65}.ds-post h2{margin:0;font-size:1.25rem;font-weight:600;line-height:1.3;letter-spacing:-.01em}.ds-post h2 a{color:var(--text,#edf5f2);text-decoration:none}.ds-post h2 a:hover{text-decoration:underline;text-decoration-color:var(--accent-strong,#55cbd3)}.ds-post h2 a:focus-visible{outline:2px solid var(--accent-strong,#55cbd3);outline-offset:3px}.ds-post p{margin:.5rem 0 0}.ds-meta{color:var(--text-muted,#9ccbc1);font-size:.875rem;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Portrait Panel",
+      "kind": "custom",
+      "refersTo": "portrait-panel",
+      "description": "Plain cut-out portrait on a flat mint panel, 4:5.",
+      "html": "<figure class=\"ds-portrait\"></figure>",
+      "css": ".ds-portrait{margin:0;width:12rem;aspect-ratio:4/5;background:var(--portrait-bg,#608a85);border-radius:var(--radius,4px);overflow:hidden}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clean Lab Notebook",
+    "overview": "A single deep-teal page that reads like a well-kept notebook: one typeface family, one container, one radius, one accent family, and everything else left out. The site was refined from an earlier noisy dark-teal look (gradients, grain, glass, a halftone portrait canvas) into a crisp system that keeps the teal identity but lets text, code and figures carry the page. Density is comfortable and reading-first; long-form posts, code and data charts are the real content.\n\nHierarchy comes from size, weight (400 vs 600) and the teal-tinted muted tone, never from decoration. Surfaces are flat and separated by 1px teal rules. The only image of the author is a plain cut-out portrait on a flat mint panel.",
+    "keyCharacteristics": [
+      "Dark teal ground (`deep-teal`) with near-white mist text and aqua links.",
+      "IBM Plex Sans for everything, IBM Plex Mono for code; both self-hosted.",
+      "One shared container (60rem) for header, footer and home; prose is a centered 37rem column; code and charts break out to a centered 50rem width.",
+      "Flat: 1px rules, no shadows, no gradients, one 4px radius.",
+      "44px minimum targets; 2px lagoon focus ring."
+    ],
+    "rules": [
+      {
+        "name": "The Teal-Tinted Muted Rule",
+        "body": "Muted text is `sea-glass-muted`, a teal-tinted tone. Never use a neutral gray for secondary text on this ground.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Accent Family Rule",
+        "body": "Accents are aqua and lagoon only. Pale mint is reserved for the primary button and the portrait panel. Do not introduce a second hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Chart Exception",
+        "body": "Plotly charts render on a light panel (#fafbfa) because their figures are authored light; this is the only light surface besides the button and portrait panel. Syntax colors come from the generated github-dark Chroma theme with its background removed so code sits on `code-well`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Only 400 and 600. Emphasis is weight plus white, not a new size or color.",
+        "section": "typography"
+      },
+      {
+        "name": "The Measure Rule",
+        "body": "Running text never exceeds 37rem (about 70 characters).",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Separation is a 1px `teal-rule` line or a tonal step. No drop shadows, glows, glass, gradients or grain.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** put every page inside the one 60rem container so header, content and footer share a left edge.",
+      "**Do** cap running text at the 37rem measure and keep it left-aligned; let code, Plotly charts and tables break out to the container.",
+      "**Do** use `sea-glass-muted` (#9ccbc1) for secondary text.",
+      "**Do** underline links with a 1px line in the accent color, offset 0.2em.",
+      "**Do** give every interactive element a 44px minimum target and rely on the global 2px `lagoon-strong` focus ring.",
+      "**Do** render icon links as monochrome inline SVG with `currentColor`, an `aria-label` and a 44px hit area.",
+      "**Do** ship animated GIFs as muted looping MP4 with a poster and reduced-motion handling.",
+      "**Do** add `referrerpolicy=\"no-referrer\"` to remote (imgur) images.",
+      "**Do** separate regions with 1px `teal-rule` hairlines and tonal steps."
+    ],
+    "donts": [
+      "**Don't** add decorative gradients, grain, glass or blur.",
+      "**Don't** add tinted cards or boxed panels around content.",
+      "**Don't** add eyebrow or kicker labels above headings.",
+      "**Don't** use neutral gray for muted text.",
+      "**Don't** add shadows, or a second radius beyond 4px.",
+      "**Don't** apply halftone, canvas or filter effects to the portrait; it stays a plain cut-out on a flat panel.",
+      "**Don't** introduce colored or multi-color brand icons.",
+      "**Don't** use a third font weight or a second typeface family."
+    ]
+  }
+}

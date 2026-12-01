@@ -76,11 +76,9 @@ To reiterate, with this device, one would type letters by tapping combinations o
 Due to the overwhelming amount of key combinations possible, there has to be some sensible way to map keys to finger presses. My first thought was to map the most typed keys to easy-to-remember finger combos. The most typed letters would only require a one finger press, and the next most typed letters would require a symmetric two finger press (i.e. Right and left thumb make the letter 'd'). The rest of the keys are relatively haphazardly mapped.
 
 <figure>
-    <div class="pure-u-1 pure-u-md-1-2">
-        <img class="pure-img" src="https://i.imgur.com/4l3EU9H.png">
-    </div>
-    <div class="pure-u-1 pure-u-md-1-2">
-        <img class="pure-img" src="https://i.imgur.com/xEuLPlE.png">
+    <div class="figure-pair">
+        <img src="https://i.imgur.com/4l3EU9H.png" alt="Finger-chord mapping for the alphabet" loading="lazy" referrerpolicy="no-referrer">
+        <img src="https://i.imgur.com/xEuLPlE.png" alt="Finger-chord mapping for important keys" loading="lazy" referrerpolicy="no-referrer">
     </div>
     <figcaption>
         Example keyboard mappings for the alphabet and important keys. Finger presses are green circles, and order goes from left pinky to thumb, then right thumb to pinky.

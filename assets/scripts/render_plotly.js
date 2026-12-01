@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', async function() {
                 ],
             };
             plotly_json.layout.showlegend = shouldHaveLegend && plotConfig.showlegend;
+            plotly_json.layout.font = Object.assign({}, plotly_json.layout.font, { family: '"IBM Plex Sans", system-ui, sans-serif' });
             await Plotly.newPlot(plotConfig.id, plotly_json.data, plotly_json.layout, config);
             plotConfig.data = null;  // Clear data to save memory
 

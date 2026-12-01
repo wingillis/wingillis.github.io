@@ -1,0 +1,15 @@
+{{- $links := slice
+  (dict "label" "Email" "url" "mailto:win.gillis@gmail.com" "icon" "images/email.svg")
+  (dict "label" "GitHub" "url" "https://github.com/wingillis" "icon" "images/github.svg")
+  (dict "label" "LinkedIn" "url" "https://www.linkedin.com/in/wingillis" "icon" "images/linkedin.svg")
+  (dict "label" "RSS feed" "url" "/index.xml" "icon" "images/rss.svg")
+-}}
+<ul class="icon-links">
+  {{- range $links }}
+  <li>
+    <a href="{{ .url }}" aria-label="{{ .label }}" title="{{ .label }}">
+      {{- with resources.Get .icon }}{{ .Content | replaceRE `<svg ` `<svg aria-hidden="true" focusable="false" ` | replaceRE ` class="inject"` "" | safeHTML }}{{ end -}}
+    </a>
+  </li>
+  {{- end }}
+</ul>

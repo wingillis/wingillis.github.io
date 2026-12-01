@@ -1,42 +1,20 @@
-<nav id="navbar" class="header">
-  <div class="nav-width">
-    <div class="pure-menu pure-menu-horizontal">
-      <a class="pure-menu-heading pure-menu-link" href="/">
-        Winthrop Gillis
-      </a>
-      <ul id="mobile-menu" class="pure-menu-list">
-        <li class="pure-menu-item pure-menu-has-children pure-menu-allow-hover">
-          <a href="#" id="menuLink1" class="pure-menu-link">Pages</a>
-          <ul class="pure-menu-children">
-            <li class="pure-menu-item">
-              <a class="pure-menu-link" href="/cv/">Science</a>
-            </li>
-            <li class="pure-menu-item">
-              <a class="pure-menu-link" href="/software/">&lt;/&gt; Software</a>
-            </li>
-            <li class="pure-menu-item">
-              <a class="pure-menu-link" href="/posts/">Blog</a>
-            </li>
-            <li class="pure-menu-item">
-              <a class="pure-menu-link" href="/gallery/">Art</a>
-            </li>
-          </ul>
+{{- $current := . -}}
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="/">Winthrop Gillis</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {{- range slice
+          (dict "label" "Science" "url" "/cv/")
+          (dict "label" "Software" "url" "/software/")
+          (dict "label" "Blog" "url" "/posts/")
+          (dict "label" "Art" "url" "/gallery/")
+        }}
+        <li>
+          <a href="{{ .url }}"{{ if hasPrefix $current.RelPermalink .url }} aria-current="{{ if eq $current.RelPermalink .url }}page{{ else }}true{{ end }}"{{ end }}>{{ .label }}</a>
         </li>
+        {{- end }}
       </ul>
-      <ul id="desktop-menu" class="pure-menu-list">
-        <li class="pure-menu-item">
-          <a class="pure-menu-link" href="/cv/">Science</a>
-        </li>
-        <li class="pure-menu-item">
-          <a class="pure-menu-link" href="/software/">&lt;/&gt; Software</a>
-        </li>
-        <li class="pure-menu-item">
-          <a class="pure-menu-link" href="/posts/">Blog</a>
-        </li>
-        <li class="pure-menu-item">
-          <a class="pure-menu-link" href="/gallery/">Art</a>
-        </li>
-      </ul>
-    </div>
+    </nav>
   </div>
-</nav>
+</header>

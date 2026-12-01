@@ -1,5 +1,6 @@
 ---
 title: Software
+description: Software, firmware and hardware projects by Winthrop Gillis.
 ---
 
 # Software, firmware, hardware

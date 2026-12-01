@@ -1,23 +1,28 @@
-{{- $gall_app := resources.Get "scripts/gallery-app.js" -}}
-<!DOCTYPE html>
-<html>
-  <head>
-    {{ partial "head.html" . }}
-  </head>
-  <body id="app">
-    {{ partial "navbar.html" }}
-    {{ partial "social_header.html" . }}
-    <div class="content text-content pure-g">
-      <div class="pure-u-1">
-        <h1>Gallery</h1>
-        <p>
-          {{ page.Content }}
-        </p>
-      </div>
-      <moving-img v-for="s in sources" :url="s"></moving-img>
-    </div>
-    <script src="{{ $gall_app.Permalink }}"></script>
-  </body>
-  {{ partial "javascripts.html" . }}
-  {{ partial "footer.html" }}
-</html>
+{{ define "main" }}
+<div class="page page--wide wrap">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  <ul class="gallery">
+    {{- range .Params.images }}
+    <li>
+      <a href="https://i.imgur.com/{{ .id }}.png">
+        <img
+          src="https://i.imgur.com/{{ .id }}l.png"
+          width="640"
+          height="360"
+          alt="{{ .alt }}"{{ with .fit }}
+          style="object-fit: {{ . }}"{{ end }}
+          loading="lazy"
+          decoding="async"
+          referrerpolicy="no-referrer">
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+</div>
+{{ end }}

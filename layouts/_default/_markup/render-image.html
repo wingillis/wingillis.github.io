@@ -1,0 +1,7 @@
+{{- $remote := hasPrefix .Destination "http" -}}
+{{- $img := "" -}}
+{{- if not $remote }}{{ $img = .Page.Resources.Get .Destination | default (resources.Get .Destination) }}{{ end -}}
+<img src="{{ with $img }}{{ .RelPermalink }}{{ else }}{{ .Destination | safeURL }}{{ end }}" alt="{{ .Text }}"
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- with $img }}{{ if ne .MediaType.SubType "svg" }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}{{ end }}
+  {{- if $remote }} referrerpolicy="no-referrer"{{ end }} loading="lazy" decoding="async">

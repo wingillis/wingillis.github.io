@@ -12,7 +12,7 @@ implement a vim-like keymapping for other applications.
 
 **Note:** this software only works for macOS.
 
-### How about a brief overview
+## How about a brief overview
 
 Hammerspoon is an application that combines the lua language with
 the macOS operating system so that you can interact with the GUI in
