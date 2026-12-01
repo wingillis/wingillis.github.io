@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
 <link rel="preload" href="/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
-{{- $styles := resources.Get "stylesheets/site_styling.scss" | css.Sass | resources.Minify | resources.Fingerprint }}
+{{- $styles := resources.Get "stylesheets/site_styling.scss" | css.Sass (dict "transpiler" "dartsass") | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}">
 
 {{- if .Params.plotly }}
